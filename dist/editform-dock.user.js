@@ -65,23 +65,78 @@ if ($('#c-posts #a-show').length) {
 
   const cPosts = $('#c-posts');
 
+  Alpine.data('uploadDialog', () => ({
+    upload: null,
+
+    init() {
+      this.upload = new Danbooru.UploadPostComponent(this.$el);
+      this.upload.initialize();
+
+      this.upload.dock = 'auto';
+
+      const editContainer = this.$el.querySelector('.upload-edit-container');
+
+      const updateEditContainerWidth = (width) => {
+        editContainer.style.setProperty('--edit-container-width', width);
+      };
+
+      updateEditContainerWidth(this.upload.editContainerWidth);
+
+      this.$watch('upload.editContainerWidth', updateEditContainerWidth);
+
+      this.syncDockMenu();
+    },
+
+    setDockAuto() {
+      this.upload.dock = 'auto';
+      this.syncDockMenu();
+    },
+
+    setDockRight() {
+      this.upload.dock = 'right';
+      this.syncDockMenu();
+    },
+
+    setDockBottom() {
+      this.upload.dock = 'bottom';
+      this.syncDockMenu();
+    },
+
+    setDockLeft() {
+      this.upload.dock = 'left';
+      this.syncDockMenu();
+    },
+
+    syncDockMenu() {
+      const dock = this.upload.dock;
+
+      this.$el.querySelector('#dock-auto-link')
+        .classList.toggle('font-bold', dock === 'auto');
+
+      this.$el.querySelector('#dock-right-link')
+        .classList.toggle('font-bold', dock === 'right');
+
+      this.$el.querySelector('#dock-bottom-link')
+        .classList.toggle('font-bold', dock === 'bottom');
+
+      this.$el.querySelector('#dock-left-link')
+        .classList.toggle('font-bold', dock === 'left');
+    },
+  }));
+
   const cUploads = $(`
     <div id="c-uploads">
       <div id="a-show">
         <div id="p-single-asset-upload" class="h-full">
           <div class="upload-container grid gap-2 h-full"
-              x-data="{ upload: new Danbooru.UploadPostComponent($el) }"
-              x-init="upload.initialize()"
+              x-data="uploadDialog"
               x-bind:data-dock="upload.dock"
-              x-bind:data-edit-container-width="upload.editContainerWidth"
-              x-bind:style='{ "--edit-container-width": upload.editContainerWidth }'
           >
             <div class="upload-image-container z-10">
               <div
                 class="media-asset-component media-asset-component-fit-height media-asset-component-fit-width flex flex-col h-full top-0"
                 data-dynamic-height="false"
                 data-scroll-on-zoom="true"
-                style="--header-initial-height: 0px; --header-visible-height: 0px; --media-asset-width: ${assetWidth}; --media-asset-height: ${assetHeight};"
               >
                 <div class="media-asset-container relative max-h-inherit overflow-hidden mx-auto">
                   <div
@@ -98,38 +153,38 @@ if ($('#c-posts #a-show').length) {
             <div class="upload-divider px-4 cursor-col-resize"></div>
             <div class="upload-edit-container">
               <div class="inline-block float-right mx-1">
-                <a class="inactive-link" href="javascript:void(0)" aria-expanded="false">
+                <a class="inactive-link" href="#" aria-expanded="false">
                   <svg class="icon svg-icon close-icon" viewBox="0 0 320 512"><use fill="currentColor" href="${ICONS_URL}#close"></use></svg>
                 </a>
               </div>
               <div class="popup-menu inline-block float-right mx-1" data-hide-on-click="true">
-                <a class="popup-menu-button inactive-link" href="javascript:void(0)" aria-expanded="false">
+                <a class="popup-menu-button inactive-link" href="#" aria-expanded="false">
                   <svg class="icon svg-icon ellipsis-icon" viewBox="0 0 448 512"><use fill="currentColor" href="${ICONS_URL}#ellipsis"></use></svg>
                 </a>
                 <ul class="popup-menu-content">
                   <li>
-                    <a x-on:click="upload.dock = 'auto'" id="dock-auto-link" title="Rotate your screen to change layout" x-bind:class="{ 'font-bold': upload.dock === 'auto' }" href="javascript:void(0)">
+                    <a x-on:click="setDockAuto" id="dock-auto-link" title="Rotate your screen to change layout" href="#">
                       <svg class="icon svg-icon rotate-icon" viewBox="0 0 512 512">
                         <use fill="currentColor" href="${ICONS_URL}#rotate"></use>
                       </svg> Automatic
                     </a>
                   </li>
                   <li>
-                    <a x-on:click="upload.dock = 'right'" id="dock-right-link" data-shortcut="shift+r" x-bind:class="{ 'font-bold': upload.dock === 'right' }" href="javascript:void(0)" title="Shortcut is shift+r">
+                    <a x-on:click="setDockRight" id="dock-right-link" data-shortcut="shift+r" href="#" title="Shortcut is shift+r">
                       <svg class="icon svg-icon dock-right-icon" viewBox="0 0 1024 1024">
                         <use fill="currentColor" href="${ICONS_URL}#dock-right"></use>
                       </svg> Dock to Right
                     </a>
                   </li>
                   <li>
-                    <a x-on:click="upload.dock = 'bottom'" id="dock-bottom-link" data-shortcut="shift+b" x-bind:class="{ 'font-bold': upload.dock === 'bottom' }" href="javascript:void(0)" title="Shortcut is shift+b">
+                    <a x-on:click="setDockBottom" id="dock-bottom-link" data-shortcut="shift+b" href="#" title="Shortcut is shift+b">
                       <svg class="icon svg-icon dock-bottom-icon" viewBox="0 0 1024 1024">
                         <use fill="currentColor" href="${ICONS_URL}#dock-bottom"></use>
                       </svg> Dock to Bottom
                     </a>
                   </li>
                   <li>
-                    <a x-on:click="upload.dock = 'left'" id="dock-left-link" data-shortcut="shift+l" x-bind:class="{ 'font-bold': upload.dock === 'left' }" href="javascript:void(0)" title="Shortcut is shift+l">
+                    <a x-on:click="setDockLeft" id="dock-left-link" data-shortcut="shift+l" href="#" title="Shortcut is shift+l">
                       <svg class="icon svg-icon dock-left-icon" viewBox="0 0 1024 1024">
                         <use fill="currentColor" href="${ICONS_URL}#dock-left"></use>
                       </svg> Dock to Left
@@ -144,6 +199,13 @@ if ($('#c-posts #a-show').length) {
     </div>
   `);
 
+  const mediaComponentElement = cUploads.find('.media-asset-component')[0];
+
+  mediaComponentElement.style.setProperty('--header-initial-height', '0px');
+  mediaComponentElement.style.setProperty('--header-visible-height', '0px');
+  mediaComponentElement.style.setProperty('--media-asset-width', `${assetWidth}px`);
+  mediaComponentElement.style.setProperty('--media-asset-height', `${assetHeight}px`);
+
   cUploads.find('.media-asset-container').append(assetImage);
   cUploads
     .find('.close-icon')
@@ -152,6 +214,9 @@ if ($('#c-posts #a-show').length) {
       Danbooru.Post.close_edit_dialog();
       e.preventDefault();
     });
+  cUploads.find('.popup-menu-content a').on('click.danbooru', (e) => {
+    e.preventDefault();
+  });
 
   const mediaAssetComponent = new Danbooru.MediaAssetComponent(cUploads.find('.media-asset-component'));
 
@@ -168,6 +233,8 @@ if ($('#c-posts #a-show').length) {
     cUploads.find('.upload-edit-container').append(editSection);
 
     $('#page').append(cUploads);
+
+    Alpine.initTree(cUploads[0]);
 
     Danbooru.RelatedTag.show();
     mediaAssetComponent.updateHeight();
