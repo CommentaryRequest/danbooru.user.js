@@ -1,15 +1,26 @@
 // ==UserScript==
 // @name         Danbooru - Dock Edit Form
 // @author       hdk5
-// @version      20260330220619
+// @version      20261129021458
 // @namespace    https://github.com/hdk5/danbooru.user.js
 // @homepageURL  https://github.com/hdk5/danbooru.user.js
-// @supportURL   https://github.com/hdk5/danbooru.user.js/issues
+
+// @updateURL    https://github.com/Kawakijin/danbooru.user.js/raw/refs/heads/master/dist/editform-dock.user.js
+// @supportURL   https://github.com/Kawakijin/danbooru.user.js/issues
+
 // @downloadURL  https://github.com/hdk5/danbooru.user.js/raw/master/dist/editform-dock.user.js
-//
+// @updateURL
+// @supportURL
 // @match        *://*.donmai.us/*
 // @grant        none
 // ==/UserScript==
+
+
+
+
+
+
+
 
 /* globals
   Danbooru
