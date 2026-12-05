@@ -1,5 +1,5 @@
 # Notice:
-This is an older fork of hdk5's userscripts with the latest available userscripts added afterwards, if you have a newer version of any of these scripts or a copy of a script not in the repo then feel free to make a PR to update or add it or message / DM me to have it added, the update url of these scripts has been removed.
+This is an older fork of hdk5's userscripts with the latest available userscripts added afterwards, if you have a newer version of any of these scripts or a copy of a script not in the repo then feel free to make a PR to update or add it or message / DM me to have it added, the update url of these scripts has been replaced with a URL to this repo.
 
 Some scripts in the dist folder that aren't mentioned in the original read me are:
 

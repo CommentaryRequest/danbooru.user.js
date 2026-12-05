@@ -3,10 +3,10 @@
 // @author       hdk5
 // @version      20241206012823
 // @namespace    https://github.com/hdk5/danbooru.user.js
-// @homepageURL  https://github.com/hdk5/danbooru.user.js
-// @supportURL   https://github.com/hdk5/danbooru.user.js/issues
-// @downloadURL  https://github.com/hdk5/danbooru.user.js/raw/master/dist/estimate-jpeg-quality.user.js
-// @updateURL    https://github.com/hdk5/danbooru.user.js/raw/master/dist/estimate-jpeg-quality.user.js
+// @homepageURL  https://github.com/Kawakijin/danbooru.user.js
+// @supportURL   https://github.com/Kawakijin/danbooru.user.js/issues
+// @downloadURL  https://github.com/Kawakijin/danbooru.user.js/raw/refs/heads/master/dist/estimate-jpeg-quality.user.js
+// @updateURL    https://github.com/Kawakijin/danbooru.user.js/raw/refs/heads/master/dist/estimate-jpeg-quality.user.js
 // @match        *://*.donmai.us/*
 // @grant        none
 // @require      https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/core.min.js

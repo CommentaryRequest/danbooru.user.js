@@ -4,8 +4,8 @@
  * @authorId 219173750980083712
  * @version 20241106223343
  * @description Quickly upload media to danbooru
- * @source https://github.com/hdk5/danbooru.user.js
- * @updateUrl https://github.com/hdk5/danbooru.user.js/raw/master/dist/upload-to-danbooru.bd.plugin.js
+ * @source https://github.com/Kawakijin/danbooru.user.js
+ * @updateUrl https://github.com/Kawakijin/danbooru.user.js/raw/refs/heads/master/dist/upload-to-danbooru.bd.plugin.js
  */
 
 /* globals

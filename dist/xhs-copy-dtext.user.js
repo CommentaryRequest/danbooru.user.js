@@ -1,12 +1,12 @@
 // ==UserScript==
 // @name         XHS - Copy DText
 // @author       hdk5
-// @version      20251124011001
+// @version      20251124011002
 // @namespace    https://github.com/hdk5/danbooru.user.js
-// @homepageURL  https://github.com/hdk5/danbooru.user.js
-// @supportURL   https://github.com/hdk5/danbooru.user.js/issues
-// @updateURL    
-// @downloadURL  https://github.com/hdk5/danbooru.user.js/raw/master/dist/xhs-copy-dtext.user.js
+// @homepageURL  https://github.com/Kawakijin/danbooru.user.js
+// @supportURL   https://github.com/Kawakijin/danbooru.user.js/issues
+// @updateURL    https://github.com/Kawakijin/danbooru.user.js/raw/refs/heads/master/dist/xhs-copy-dtext.user.js
+// @downloadURL  https://github.com/Kawakijin/danbooru.user.js/raw/refs/heads/master/dist/xhs-copy-dtext.user.js
 // @match        https://www.xiaohongshu.com/*
 // @match        https://www.rednote.com/*
 // @grant        none

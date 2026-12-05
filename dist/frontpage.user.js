@@ -4,10 +4,10 @@
 // @author       hdk5
 // @version      20241106223343
 // @namespace    https://github.com/hdk5/danbooru.user.js
-// @homepageURL  https://github.com/hdk5/danbooru.user.js
-// @supportURL   https://github.com/hdk5/danbooru.user.js/issues
-// @downloadURL  https://github.com/hdk5/danbooru.user.js/raw/master/dist/frontpage.user.js
-// @updateURL    https://github.com/hdk5/danbooru.user.js/raw/master/dist/frontpage.user.js
+// @homepageURL  https://github.com/Kawakijin/danbooru.user.js
+// @supportURL   https://github.com/Kawakijin/danbooru.user.js/issues
+// @downloadURL  https://github.com/Kawakijin/danbooru.user.js/raw/refs/heads/master/dist/frontpage.user.js
+// @updateURL    https://github.com/Kawakijin/danbooru.user.js/raw/refs/heads/master/dist/frontpage.user.js
 // @run-at       document-start
 // @match        *://*.donmai.us/
 // @grant        GM_registerMenuCommand

@@ -3,9 +3,9 @@
 // @author       hdk5
 // @version      20260525203715
 // @namespace    https://github.com/hdk5/danbooru.user.js
-// @homepageURL  https://github.com/hdk5/danbooru.user.js
-// @supportURL   https://github.com/hdk5/danbooru.user.js/issues
-// @downloadURL  https://github.com/hdk5/danbooru.user.js/raw/master/dist/copy-commentary.user.js
+// @homepageURL  https://github.com/Kawakijin/danbooru.user.js
+// @supportURL   https://github.com/Kawakijin/danbooru.user.js/issues
+// @downloadURL  https://github.com/Kawakijin/danbooru.user.js/raw/refs/heads/master/dist/copy-commentary.user.js
 // 
 // @match        *://*.donmai.us/*
 // @grant        GM_addStyle

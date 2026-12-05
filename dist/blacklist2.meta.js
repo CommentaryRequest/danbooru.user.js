@@ -2,11 +2,11 @@
 // @name Danbooru - Blacklist2
 // @version 20250619163621
 // @author hdk5
-// @supportURL https://github.com/hdk5/danbooru.user.js/issues
+// @supportURL https://github.com/Kawakijin/danbooru.user.js/issues
 // @match *://*.donmai.us/*
-// @downloadURL https://github.com/hdk5/danbooru.user.js/raw/master/dist/blacklist2.user.js
+// @downloadURL https://github.com/Kawakijin/danbooru.user.js/raw/refs/heads/master/dist/blacklist2.user.js
 // @grant none
-// @homepageURL https://github.com/hdk5/danbooru.user.js
+// @homepageURL https://github.com/Kawakijin/danbooru.user.js
 // @namespace https://github.com/hdk5/danbooru.user.js
-// @updateURL https://github.com/hdk5/danbooru.user.js/raw/master/dist/blacklist2.meta.js
+// @updateURL https://github.com/Kawakijin/danbooru.user.js/raw/refs/heads/master/dist/blacklist2.meta.js
 // ==/UserScript==

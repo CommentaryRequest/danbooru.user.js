@@ -3,9 +3,9 @@
 // @author       hdk5
 // @version      20260105094153
 // @namespace    https://github.com/hdk5/danbooru.user.js
-// @homepageURL  https://github.com/hdk5/danbooru.user.js
-// @supportURL   https://github.com/hdk5/danbooru.user.js/issues
-// @downloadURL  https://github.com/hdk5/danbooru.user.js/raw/master/dist/is-first-upload.user.js
+// @homepageURL  https://github.com/Kawakijin/danbooru.user.js
+// @supportURL   https://github.com/Kawakijin/danbooru.user.js/issues
+// @downloadURL  https://github.com/Kawakijin/danbooru.user.js/raw/refs/heads/master/dist/is-first-upload.user.js
 // @updateURL    
 // @match        *://*.donmai.us/*
 // @grant        none
