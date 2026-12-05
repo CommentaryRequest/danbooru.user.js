@@ -4,10 +4,9 @@
 // @version      20260511080240
 // @description  another userscript for uploading to danbooru
 // @namespace    https://github.com/hdk5/danbooru.user.js
-// @homepageURL  https://github.com/Kawakijin/danbooru.user.js
-// @supportURL   https://github.com/Kawakijin/danbooru.user.js/issues
-//
-// @downloadURL  https://github.com/Kawakijin/danbooru.user.js/raw/refs/heads/master/dist/upload-to-danbooru.user.js
+// @homepageURL  https://github.com/Kawakijin/old-danbooru.user.js
+// @supportURL   https://github.com/Kawakijin/old-danbooru.user.js/issues
+// @downloadURL  https://github.com/Kawakijin/old-danbooru.user.js/raw/refs/heads/master/dist/upload-to-danbooru.user.js
 // @match        *://fantia.jp/*
 // @match        *://misskey.io/*
 // @match        *://www.pixiv.net/*
