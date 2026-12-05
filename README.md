@@ -32,7 +32,7 @@ Some scripts in the dist folder that aren't mentioned in the original read me ar
 [Install](fix-twitter-logo.js)
 ------
 
-The rest of this readme remains unchanged.
+Apart from a notice and link for Upload To Danbooru, the rest of this readme remains unchanged.
 
 # danbooru.user.js
 
@@ -61,7 +61,11 @@ Either:
 
 Adds button for uploading to Danbooru onto various websites.
 
-[Details](readme/upload-to-danbooru.md) | [Install](/dist/upload-to-danbooru.user.js?raw=1)
+[Details](readme/upload-to-danbooru.md) | [Install](/dist/old-upload-to-danbooru.user.js?raw=1)
+
+Note that the above version does *not* work with the new Twitter UI, use the following script instead if you're on the new UI.
+
+[Details](readme/upload-to-danbooru.md) | [Install (New)](/dist/upload-to-danbooru.user.js?raw=1)
 
 ### Blacklist2
 
