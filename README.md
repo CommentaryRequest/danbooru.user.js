@@ -5,31 +5,31 @@ Some scripts in the dist folder that aren't mentioned in the original read me ar
 
 ### Copy Commentary
 
-[Install](copy-commentary.user.js)
+[Install](/dist/copy-commentary.user.js?raw=1)
 
 
 ###  Expand Searchbox (conflicts and does not work with IndexedAutocomplete)
 
-[Install](expand-search-box.user.js)
+[Install](/dist/expand-search-box.user.js?raw=1)
 
 
 ### First Upload
 
-[Install](first-upload.user.js)
+[Install](/dist/first-upload.user.js?raw=1)
 
 ### Fix Pixiv Source
 
-[Install](fix-pixiv-source.user.js)
+[Install](/dist/fix-pixiv-source.user.js?raw=1)
 
 
 ### Fix Pixiv Source
 
-[Install](fix-pixiv-source.user.js)
+[Install](/dist/fix-pixiv-source.user.js?raw=1)
 
 
 ### Fix Twitter Logo
 
-[Install](fix-twitter-logo.js)
+[Install](/dist/fix-twitter-logo.js?raw=1)
 ------
 
 Apart from a notice and link for Upload To Danbooru, the rest of this readme remains unchanged.
