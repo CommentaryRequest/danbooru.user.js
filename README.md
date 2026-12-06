@@ -29,7 +29,7 @@ Some scripts in the dist folder that aren't mentioned in the original read me ar
 
 ### Fix Twitter Logo
 
-[Install](/dist/fix-twitter-logo.js?raw=1)
+[Install](/dist/fix-twitter-logo.user.js?raw=1)
 ------
 
 Apart from a notice and link for Upload To Danbooru, the rest of this readme remains unchanged.
