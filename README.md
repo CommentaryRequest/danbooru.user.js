@@ -22,11 +22,6 @@ Some scripts in the dist folder that aren't mentioned in the original read me ar
 [Install](/dist/fix-pixiv-source.user.js?raw=1)
 
 
-### Fix Pixiv Source
-
-[Install](/dist/fix-pixiv-source.user.js?raw=1)
-
-
 ### Fix Twitter Logo
 
 [Install](/dist/fix-twitter-logo.user.js?raw=1)
