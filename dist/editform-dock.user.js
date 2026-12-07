@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Danbooru - Dock Edit Form
-// @author       hdk5
-// @version      20261129021458
+// @author       hdk5, TypeA2
+// @version      20261207100231
 // @namespace    https://github.com/hdk5/danbooru.user.js
 // @homepageURL  https://github.com/Kawakijin/danbooru.user.js
 // @updateURL    https://github.com/Kawakijin/danbooru.user.js/raw/refs/heads/master/dist/editform-dock.user.js
@@ -152,6 +152,10 @@ if ($('#c-posts #a-show').length) {
             </div>
             <div class="upload-divider px-4 cursor-col-resize"></div>
             <div class="upload-edit-container">
+              <div stlye="display: none;" class="post_artist_commentary_original_description">
+                <!-- Dummy so related tags doesn't throw -->
+                <div class="dtext-editor" x-data="dtextEditorComponent($root)" x-init="editor.initialize({})"></div>
+              </div>
               <div class="inline-block float-right mx-1">
                 <a class="inactive-link" href="#" aria-expanded="false">
                   <svg class="icon svg-icon close-icon" viewBox="0 0 320 512"><use fill="currentColor" href="${ICONS_URL}#close"></use></svg>
@@ -234,7 +238,8 @@ if ($('#c-posts #a-show').length) {
 
     $('#page').append(cUploads);
 
-    Alpine.initTree(cUploads[0]);
+    // This just seems to break everything by double-initializing?
+    // Alpine.initTree(cUploads[0]);
 
     Danbooru.RelatedTag.show();
     mediaAssetComponent.updateHeight();
