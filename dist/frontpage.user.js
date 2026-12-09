@@ -12,6 +12,8 @@
 // @match        *://*.donmai.us/
 // @grant        GM_registerMenuCommand
 // @grant        GM_addStyle
+// @grant        GM_xmlhttpRequest
+// @connect      raw.githubusercontent.com
 // @require      https://github.com/sizzlemctwizzle/GM_config/raw/4aa57fee9bea0a5a8a1a50d826ad90c1d0ad3707/gm_config.js
 // ==/UserScript==
 
@@ -24,7 +26,6 @@
 
 GM_addStyle(`body { visibility: hidden; }`)
 
-const RESOURCE_HASH = '202ec3a9b9af44912b6b553cfea94f9d51b55882'
 const THEMES = {
   'Gelbooru': { slug: 'gelbooru', ext: 'gif', rendering: 'pixelated' },
   'Gelbooru (NSFW)': { slug: 'gelbooru-h', ext: 'png', rendering: 'pixelated' },
@@ -68,12 +69,22 @@ GM_registerMenuCommand('Settings', () => {
 function getCounterUrl(n, theme) {
   theme ??= GM_config.get('theme')
   const { slug, ext } = THEMES[theme]
-  return `https://raw.githubusercontent.com/hdk5/danbooru.user.js/${RESOURCE_HASH}/resource/counter/${slug}/${n}.${ext}`
+  return `https://raw.githubusercontent.com/Kawakijin/danbooru.user.js/refs/heads/master/resource/counter/${slug}/${n}.${ext}`
 }
 
 function updateCounterUrls() {
-  for (let n = 0; n <= 9; ++n)
-    $(`.counter-girl img[alt=${n}]`).attr('src', getCounterUrl(n))
+  $('.counter-girl img').each(function () {
+    const img = this
+
+    GM_xmlhttpRequest({
+      method: 'GET',
+      url: getCounterUrl(img.alt),
+      responseType: 'blob',
+      onload(response) {
+        img.src = URL.createObjectURL(response.response)
+      },
+    })
+  })
 }
 
 document.addEventListener('DOMContentLoaded', () => {
